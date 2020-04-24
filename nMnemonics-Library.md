@@ -104,7 +104,7 @@ Welcome to the nEShit wiki!
  No Description
 
 * _ClickIngredient_
-* No Description
+ No Description
 
 6.**Card Stuffs:**
 
